@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:3000
+
+### 创建任务
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "id": "task-001",
+  "title": "学习 NestJS",
+  "description": "使用 REST Client 验证任务接口",
+  "status": "todo",
+  "createdAt": "2026-11-26T07:00:00.000Z"
+}
+
+### 获取所有任务
+GET {{baseUrl}}/tasks
+
+### 按状态筛选任务
+GET {{baseUrl}}/tasks/status?status=todo
+
+### 局部更新任务
+PATCH {{baseUrl}}/tasks/task-001
+Content-Type: application/json
+
+{
+  "title": "学习 NestJS 和 REST Client",
+  "status": "in_progress"
+}
+
+### 删除任务
+DELETE {{baseUrl}}/tasks/task-001
+
+### 再次获取所有任务（确认任务已删除）
+GET {{baseUrl}}/tasks
+
+### 验证标题必填（预期返回 400）
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "id": "task-invalid",
+  "title": "   ",
+  "description": "标题为空白",
+  "status": "todo",
+  "createdAt": "2026-11-26T07:00:00.000Z"
+}
