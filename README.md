@@ -9,6 +9,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18.7-4169E1?logo=postgresql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.x-3178C6?logo=typescript&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Test-Vitest%204-6E9F18?logo=vitest&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 </div>
 
@@ -156,8 +157,14 @@ commit message 写**为什么**，不写"改了什么"——diff 已经说明改
 
 - [ ] 第 2 周巩固：完成 [01-路线图.md](01-路线图.md) 第 2 周的 **8 道巩固练习**（DI 没吃透，第 4、6 周会很疼）
 - [ ] 第 3 周：手写 5 张表 DDL → 12 道 SQL 练习 → 备份恢复演练
-- [ ] 补一个 MIT LICENSE（可选）
+- [x] 补一个 MIT LICENSE
 - [ ] 第 7 周给 `taskboard` 加 GitHub Actions（lint / test / build）
+
+---
+
+## 许可
+
+本项目基于 [MIT License](LICENSE) 开源，欢迎参考学习。
 
 ---
 
