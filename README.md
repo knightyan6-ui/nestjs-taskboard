@@ -86,6 +86,8 @@ pnpm lint                   # oxlint
 ├── 02-任务看板-需求与API.md        # 角色权限、数据模型、API 契约、错误码
 ├── 03-进度与验收清单.md            # 可勾选清单、复盘模板、卡住怎么办
 ├── 04-PostgreSQL-基础.md          # SQL 教材：psql、12 道练习、EXPLAIN、事务
+├── LICENSE                       # MIT
+├── notes/                        # 每周实测结论、卡点记录（week-2.md 已开好）
 └── taskboard/                    # NestJS 12 应用（ESM + Vitest + oxlint）
     ├── src/tasks/                # 第 1–2 周的产物：控制器 / 服务 / 仓储接口
     ├── docs/api.http             # 接口请求样例（REST Client 可直接发）
