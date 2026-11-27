@@ -1,0 +1,19 @@
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 依赖与构建产物
+node_modules/
+dist/
+*.tsbuildinfo
+
+# 日志与覆盖率
+*.log
+coverage/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
